@@ -1,0 +1,181 @@
+{
+  "parent": "mbs:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:dead_bush",
+      "id": "minecraft:dead_bush"
+    },
+    "title": {
+      "translate": "advancements.mbs.ghost_town.title",
+      "fallback": "Dead end"
+    },
+    "description": {
+      "translate": "advancements.mbs.ghost_town.description",
+      "fallback": "Wander into the Dead Forest's ghost town"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dead_house_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_house_2",
+            "structures": [
+              "mbs:dead_house_2"
+            ]
+          }
+        }
+      }
+    },
+    "dead_house_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_house_3",
+            "structures": [
+              "mbs:dead_house_3"
+            ]
+          }
+        }
+      }
+    },
+    "dead_house_4": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_house_4",
+            "structures": [
+              "mbs:dead_house_4"
+            ]
+          }
+        }
+      }
+    },
+    "dead_house_5_bed": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_house_5_bed",
+            "structures": [
+              "mbs:dead_house_5_bed"
+            ]
+          }
+        }
+      }
+    },
+    "dead_house_5_path": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_house_5_path",
+            "structures": [
+              "mbs:dead_house_5_path"
+            ]
+          }
+        }
+      }
+    },
+    "dead_big_house_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_big_house_1",
+            "structures": [
+              "mbs:dead_big_house_1"
+            ]
+          }
+        }
+      }
+    },
+    "dead_wood_cart": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_wood_cart",
+            "structures": [
+              "mbs:dead_wood_cart"
+            ]
+          }
+        }
+      }
+    },
+    "dead_wood_church": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_wood_church",
+            "structures": [
+              "mbs:dead_wood_church"
+            ]
+          }
+        }
+      }
+    },
+    "dead_wood_ghost_train": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_wood_ghost_train",
+            "structures": [
+              "mbs:dead_wood_ghost_train"
+            ]
+          }
+        }
+      }
+    },
+    "dead_wood_smiths": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_wood_smiths",
+            "structures": [
+              "mbs:dead_wood_smiths"
+            ]
+          }
+        }
+      }
+    },
+    "dead_wood_train_tracks": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mbs:dead_wood_train_tracks",
+            "structures": [
+              "mbs:dead_wood_train_tracks"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dead_house_2",
+      "dead_house_3",
+      "dead_house_4",
+      "dead_house_5_bed",
+      "dead_house_5_path",
+      "dead_big_house_1",
+      "dead_wood_cart",
+      "dead_wood_church",
+      "dead_wood_ghost_train",
+      "dead_wood_smiths",
+      "dead_wood_train_tracks"
+    ]
+  ]
+}

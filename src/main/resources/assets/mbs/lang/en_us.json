@@ -7,5 +7,19 @@
   "mbs.curseforge": "CurseForge",
   "mbs.modrinth": "Modrinth",
   "filled_map.mbs.gold_hoard_map": "Gold Hoard Map",
-  "filled_map.mbs.big_camp_map": "Big Camp Map"
+  "filled_map.mbs.big_camp_map": "Big Camp Map",
+  "advancements.mbs.root.title": "Bounty hunter",
+  "advancements.mbs.root.description": "Discover one of Moog's Bountiful Structures",
+  "advancements.mbs.ghost_town.title": "Dead end",
+  "advancements.mbs.ghost_town.description": "Wander into the Dead Forest's ghost town",
+  "advancements.mbs.gold_pile.title": "Gold rush",
+  "advancements.mbs.gold_pile.description": "Find a gold pile",
+  "advancements.mbs.pirate_stash.title": "Arr you serious",
+  "advancements.mbs.pirate_stash.description": "Open a pirate stash. Check it for a map",
+  "advancements.mbs.big_camp.title": "Happy camper",
+  "advancements.mbs.big_camp.description": "Find one of the three big camps",
+  "advancements.mbs.lodestone_circle.title": "Going in circles",
+  "advancements.mbs.lodestone_circle.description": "Find a Lodestone Circle",
+  "advancements.mbs.full_bounty.title": "Full bounty",
+  "advancements.mbs.full_bounty.description": "Find the ghost town, a gold pile, a big camp, a Lodestone Circle and a pirate stash"
 }
