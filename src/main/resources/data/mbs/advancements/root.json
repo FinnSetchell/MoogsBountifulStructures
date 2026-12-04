@@ -6,7 +6,7 @@
     },
     "title": {
       "translate": "advancements.mbs.root.title",
-      "fallback": "Bounty hunter"
+      "fallback": "Moog's Bountiful Structures"
     },
     "description": {
       "translate": "advancements.mbs.root.description",
