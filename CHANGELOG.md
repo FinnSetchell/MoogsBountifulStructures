@@ -6,6 +6,7 @@
 
 ### Added
 - Chests can hold maps that lead to gold piles and the big camps
+- Advancements for finding the ghost town, gold piles, big camps, Lodestone Circles and pirate stashes, plus a Full bounty challenge for finding all of them
 
 ### Fixed
 - Chests that were meant to hold enchanted books, such as the abandoned house's, now give them instead of a blank book
@@ -20,7 +21,7 @@
 
 ### Changed
 - Biomes O' Plenty is listed as a required dependency again on CurseForge and Modrinth
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 
 ---
 
