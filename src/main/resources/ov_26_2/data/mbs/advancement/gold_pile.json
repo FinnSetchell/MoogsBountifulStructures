@@ -1,0 +1,102 @@
+{
+  "parent": "mbs:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_ingot"
+    },
+    "title": {
+      "translate": "advancements.mbs.gold_pile.title",
+      "fallback": "Gold rush"
+    },
+    "description": {
+      "translate": "advancements.mbs.gold_pile.description",
+      "fallback": "Find a gold pile"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "plainsandgrass_gold_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mbs:plainsandgrass_gold_pile"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "jungle_gold_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mbs:jungle_gold_pile"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "desert_gold_pile_with_land": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mbs:desert_gold_pile_with_land"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_gold_pile_iron_golem": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mbs:dead_gold_pile_iron_golem"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "plainsandgrass_gold_pile",
+      "jungle_gold_pile",
+      "desert_gold_pile_with_land",
+      "dead_gold_pile_iron_golem"
+    ]
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "mbs:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:lodestone"
+    },
+    "title": {
+      "translate": "advancements.mbs.lodestone_circle.title",
+      "fallback": "Going in circles"
+    },
+    "description": {
+      "translate": "advancements.mbs.lodestone_circle.description",
+      "fallback": "Find a Lodestone Circle"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "lodestone_circle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:lodestone_circle"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "lodestone_circle"
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "mbs:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "translate": "advancements.mbs.pirate_stash.title",
+      "fallback": "Arr you serious"
+    },
+    "description": {
+      "translate": "advancements.mbs.pirate_stash.description",
+      "fallback": "Open a pirate stash. Check it for a map"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "loot": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "mbs:pirate_stash"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "loot"
+    ]
+  ]
+}

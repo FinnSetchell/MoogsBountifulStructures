@@ -1,0 +1,417 @@
+{
+  "parent": "mbs:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_apple"
+    },
+    "title": {
+      "translate": "advancements.mbs.full_bounty.title",
+      "fallback": "Full bounty"
+    },
+    "description": {
+      "translate": "advancements.mbs.full_bounty.description",
+      "fallback": "Find the ghost town, a gold pile, a big camp, a Lodestone Circle and a pirate stash"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dead_house_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_house_2"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_house_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_house_3"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_house_4": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_house_4"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_house_5_bed": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_house_5_bed"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_house_5_path": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_house_5_path"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_big_house_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_big_house_1"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_wood_cart": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_wood_cart"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_wood_church": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_wood_church"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_wood_ghost_train": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_wood_ghost_train"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_wood_smiths": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_wood_smiths"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_wood_train_tracks": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_wood_train_tracks"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "plainsandgrass_gold_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:plainsandgrass_gold_pile"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "jungle_gold_pile": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:jungle_gold_pile"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "desert_gold_pile_with_land": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:desert_gold_pile_with_land"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead_gold_pile_iron_golem": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:dead_gold_pile_iron_golem"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "plainsandgrass_house_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:plainsandgrass_house_2"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "jungle_house_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:jungle_house_2"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "desert_big_house_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:desert_big_house_1"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lodestone_circle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:lodestone_circle"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pirate_stash_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:pirate_stash_1"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dead_house_2",
+      "dead_house_3",
+      "dead_house_4",
+      "dead_house_5_bed",
+      "dead_house_5_path",
+      "dead_big_house_1",
+      "dead_wood_cart",
+      "dead_wood_church",
+      "dead_wood_ghost_train",
+      "dead_wood_smiths",
+      "dead_wood_train_tracks"
+    ],
+    [
+      "plainsandgrass_gold_pile",
+      "jungle_gold_pile",
+      "desert_gold_pile_with_land",
+      "dead_gold_pile_iron_golem"
+    ],
+    [
+      "plainsandgrass_house_2",
+      "jungle_house_2",
+      "desert_big_house_1"
+    ],
+    [
+      "lodestone_circle"
+    ],
+    [
+      "pirate_stash_1"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "parent": "mbs:pirate_stash",
+  "display": {
+    "icon": {
+      "id": "minecraft:campfire"
+    },
+    "title": {
+      "translate": "advancements.mbs.big_camp.title",
+      "fallback": "Happy camper"
+    },
+    "description": {
+      "translate": "advancements.mbs.big_camp.description",
+      "fallback": "Find one of the three big camps"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "plainsandgrass_house_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:plainsandgrass_house_2"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "jungle_house_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:jungle_house_2"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "desert_big_house_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mbs:desert_big_house_1"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "plainsandgrass_house_2",
+      "jungle_house_2",
+      "desert_big_house_1"
+    ]
+  ]
+}
