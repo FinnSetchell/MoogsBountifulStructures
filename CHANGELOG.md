@@ -8,6 +8,7 @@
 - Minecraft 26.3 support
 - Chests can hold maps that lead to gold piles and the big camps
 - A ruined stone arch now generates across the Overworld
+- Advancements for finding the ghost town, gold piles, big camps, Lodestone Circles and pirate stashes, plus a Full bounty challenge for finding all of them
 
 ### Fixed
 - Chests on Minecraft 26.3 now give full stacks and enchanted items, the same as on older versions
@@ -20,8 +21,7 @@
 
 ### Changed
 - Biomes O' Plenty is listed as a required dependency again on CurseForge and Modrinth
-- Now requires Moog's Structure Lib 4.0.0 or newer
-- Now needs Moog's Structure Lib 3.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 
 ---
 
