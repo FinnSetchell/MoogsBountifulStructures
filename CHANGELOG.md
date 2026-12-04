@@ -2,7 +2,7 @@
 
 ---
 
-## [1.0.6]
+## [1.1.0]
 
 ### Added
 - Chests can hold maps that lead to gold piles and the big camps
